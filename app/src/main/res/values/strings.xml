@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Glass Launcher</string>
+    <string name="search">Search</string>
+    <string name="app_library">App Library</string>
+    <string name="done">Done</string>
+    <string name="edit_home">Edit Home Screen</string>
+    <string name="add_to_dock">Add to Dock</string>
+    <string name="remove_from_dock">Remove from Dock</string>
+    <string name="app_info">App Info</string>
+    <string name="uninstall">Remove App</string>
+    <string name="dock_full">The Dock is full</string>
+    <string name="no_results">No results</string>
+    <string name="launch_failed">Couldn\'t open the app</string>
+
+    <string name="cat_social">Social</string>
+    <string name="cat_productivity">Productivity</string>
+    <string name="cat_creativity">Creativity</string>
+    <string name="cat_entertainment">Entertainment</string>
+    <string name="cat_games">Games</string>
+    <string name="cat_information">Information &amp; Reading</string>
+    <string name="cat_travel">Travel</string>
+    <string name="cat_utilities">Utilities</string>
+</resources>

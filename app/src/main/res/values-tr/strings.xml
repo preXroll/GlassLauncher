@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Glass Launcher</string>
+    <string name="search">Ara</string>
+    <string name="app_library">Uygulama Kitaplığı</string>
+    <string name="done">Bitti</string>
+    <string name="edit_home">Ana Ekranı Düzenle</string>
+    <string name="add_to_dock">Dock\'a Ekle</string>
+    <string name="remove_from_dock">Dock\'tan Çıkar</string>
+    <string name="app_info">Uygulama Bilgisi</string>
+    <string name="uninstall">Uygulamayı Kaldır</string>
+    <string name="dock_full">Dock dolu</string>
+    <string name="no_results">Sonuç yok</string>
+    <string name="launch_failed">Uygulama açılamadı</string>
+
+    <string name="cat_social">Sosyal</string>
+    <string name="cat_productivity">Üretkenlik</string>
+    <string name="cat_creativity">Yaratıcılık</string>
+    <string name="cat_entertainment">Eğlence</string>
+    <string name="cat_games">Oyunlar</string>
+    <string name="cat_information">Bilgi ve Okuma</string>
+    <string name="cat_travel">Seyahat</string>
+    <string name="cat_utilities">Araçlar</string>
+</resources>
